@@ -30,11 +30,11 @@
 | **01** | **Mekong Eco-Shield AI** *(Flagship)* | Cảnh báo sớm thiên tai ĐBSCL (dữ liệu mở NASA EONET, USGS, GDACS), bản đồ 3D MapLibre, SOS Offline, trợ lý giọng nói 4 ngôn ngữ (Việt – Khmer – Thái – Anh) & mô hình tín dụng xanh Eco-Credit AI | https://mekong-eco-shield.pages.dev |
 | **02** | **MedTech Core** | Bản thử nghiệm V-Health Twin & Primary AI hỗ trợ tuyến y tế cơ sở | https://medtech-core-byt.pages.dev |
 | **03** | **G-BioPrint Nexus** | Mô phỏng nghiên cứu công nghệ in tế bào mô tự thân trong môi trường vi trọng lực | https://g-bioprint-nexus.datdanh279.workers.dev |
-| **04** | **OmniTranche** | Mô hình tài chính cấu trúc phân tầng rủi ro Senior / Mezzanine / Equity | https://omnitranche.datdanh279.workers.dev/ |
-| **05** | **OmniShield** | Mô hình lá chắn quản trị rủi ro Thiên nga đen & WORM Audit Vault | https://omnishield.datdanh279.workers.dev/ |
-| **06** | **OmniHedge** | Phòng vệ định lượng Delta-Gamma & mô phỏng Monte Carlo cho rủi ro giá nông sản | https://omnihedge.datdanh279.workers.dev/ |
-| **07** | **OmniClear** | Mô hình thanh toán bù trừ đa phương & đối chiếu Atomic DvP chuỗi cung ứng | https://omniclear-demo.datdanh279.workers.dev |
-| **08** | **Motion Heritage Bank** | Sáng kiến bảo tồn di sản cử động nghệ nhân 120fps & bảo vệ bản quyền số | https://motion-heritage-bank.datdanh279.workers.dev/ |
+| **04** | **OmniTranche** | Mô hình tài chính cấu trúc phân tầng rủi ro hỗ trợ vốn cho HTX & doanh nghiệp nhỏ | https://omnitranche.datdanh279.workers.dev/ |
+| **05** | **OmniShield** | Mô hình lá chắn quản trị rủi ro Thiên nga đen & minh bạch kiểm toán vận hành | https://omnishield.datdanh279.workers.dev/ |
+| **06** | **OmniHedge** | Phòng vệ định lượng hỗ trợ giảm thiểu rủi ro biến động giá nông sản | https://omnihedge.datdanh279.workers.dev/ |
+| **07** | **OmniClear** | Mô hình thanh toán bù trừ đa phương giảm ùn tắc công nợ chéo chuỗi cung ứng | https://omniclear-demo.datdanh279.workers.dev |
+| **08** | **Motion Heritage Bank** | Sáng kiến bảo tồn di sản cử động nghệ nhân độ chính xác cao & bảo hộ bản quyền số | https://motion-heritage-bank.datdanh279.workers.dev/ |
 
 ---
 
@@ -43,6 +43,11 @@
 - **Giai đoạn hiện tại (Prototype / MVP):** Cả 8 dự án là bản thử nghiệm nghiên cứu cộng đồng phi thương mại (công bố 29/12/2026) nhằm trình diễn kiến trúc, dự thi sáng kiến khởi nghiệp và lấy phản hồi thực địa.
 - **Nguồn dữ liệu mở:** **Mekong Eco-Shield AI** kết nối trực tiếp nguồn dữ liệu thiên tai mở quốc tế (**NASA EONET**, **USGS**, **GDACS**); các chỉ số mặn cấp xã và 7 mô hình vệ tinh hiện chạy ở chế độ mô phỏng thử nghiệm.
 - **Nguyên tắc Zero-PII:** Không thu thập CCCD, thông tin ngân hàng hay hồ sơ y tế thật của người dùng; không thay thế bản tin khí tượng thủy văn, tư vấn y khoa hay dịch vụ tài chính được cấp phép.
+
+---
+
+
+- **Bảo hộ sở hữu trí tuệ (Closed-Source):** Kho công khai này chỉ lưu trang giới thiệu & định danh tác giả. Toàn bộ mã nguồn lõi, thuật toán, tham số và tài liệu kỹ thuật chi tiết của 8 dự án được lưu trữ riêng tư tuyệt đối (**All Rights Reserved — DANH ĐẠT**).
 
 ---
 
