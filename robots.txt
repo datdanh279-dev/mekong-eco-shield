@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://datdanh279-dev.github.io/mekong-eco-shield/sitemap.xml
