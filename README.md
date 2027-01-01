@@ -15,7 +15,7 @@
 | **Họ và tên** | **DANH ĐẠT** |
 | **Ngày tháng năm sinh** | **12/03/2000** |
 | **Quê quán / Dân tộc** | Tỉnh An Giang, Việt Nam · Dân tộc Khmer |
-| **Đào tạo đại học** | Sinh viên năm 4, ngành **Tài chính – Ngân hàng**, **Trường Đại học Kiên Giang** |
+| **Đào tạo đại học** | Sinh viên ngành **Tài chính – Ngân hàng**, **Trường Đại học Kiên Giang** |
 | **Chương trình tập huấn** | Học viên chương trình **Kỹ năng cho Tương lai (S4F – Skills for Future)** của **Hội đồng Anh (British Council)** tại Việt Nam; tham gia tập huấn & kết nối cùng mạng lưới **Cựu sinh viên Úc (Australian Alumni)** |
 | **Trang Hồ sơ 8 Dự án (Live)** | https://datdanh279-dev.github.io/mekong-eco-shield/ |
 
@@ -53,6 +53,6 @@
 
 ## English Summary
 
-**DANH ĐẠT** (born **March 12, 2000**; Khmer community, An Giang Province, Vietnam; final-year Finance & Banking student at **Kien Giang University**; trainee in the **British Council Skills for Future – S4F** programme and participant in **Australian Alumni** mentoring sessions) is the author of **8 non-commercial research prototypes** launched in December 2026, led by flagship **Mekong Eco-Shield AI** (`https://mekong-eco-shield.pages.dev`). Full bilingual dossier: https://datdanh279-dev.github.io/mekong-eco-shield/.
+**DANH ĐẠT** (born **March 12, 2000**; Khmer community, An Giang Province, Vietnam; Finance & Banking student at **Kien Giang University**; trainee in the **British Council Skills for Future – S4F** programme and participant in **Australian Alumni** mentoring sessions) is the author of **8 non-commercial research prototypes** launched in December 2026, led by flagship **Mekong Eco-Shield AI** (`https://mekong-eco-shield.pages.dev`). Full bilingual dossier: https://datdanh279-dev.github.io/mekong-eco-shield/.
 
 © 2026–2027 **DANH ĐẠT** (12/03/2000) · An Giang, Vietnam.
